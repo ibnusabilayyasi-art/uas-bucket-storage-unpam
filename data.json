@@ -1,0 +1,185 @@
+{
+  "buckets": [
+    {
+      "name": "bucket-akademik",
+      "description": "Penyimpanan data mahasiswa",
+      "createdAt": "2026-12-01T08:00:00Z",
+      "folders": [
+        "Data Mahasiswa",
+        "Data Nilai",
+        "Kartu_Rencana_Studi",
+        "Transkrip_Nilai"
+      ],
+      "files": [
+        {
+          "id": "f1",
+          "name": "Data_Mahasiswa_SI_Semester5.xlsx",
+          "folder": "Data Mahasiswa",
+          "size": 245760,
+          "type": "XLSX",
+          "uploadedAt": "2026-12-02T09:15:00Z"
+        },
+        {
+          "id": "f2",
+          "name": "KRS_Gasal_2026.pdf",
+          "folder": "Kartu_Rencana_Studi",
+          "size": 184320,
+          "type": "PDF",
+          "uploadedAt": "2026-12-03T10:30:00Z"
+        },
+        {
+          "id": "f3",
+          "name": "Transkrip_Nilai_Sementara.pdf",
+          "folder": "Transkrip_Nilai",
+          "size": 312400,
+          "type": "PDF",
+          "uploadedAt": "2026-12-04T14:20:00Z"
+        }
+      ]
+    },
+    {
+      "name": "bucket-dosen",
+      "description": "Penyimpanan data dosen",
+      "createdAt": "2026-12-01T08:05:00Z",
+      "folders": [
+        "Data Dosen",
+        "RPS",
+        "Materi_Pengajaran"
+      ],
+      "files": [
+        {
+          "id": "f4",
+          "name": "Profil_Dosen_FILKOM.docx",
+          "folder": "Data Dosen",
+          "size": 156800,
+          "type": "DOCX",
+          "uploadedAt": "2026-12-02T11:00:00Z"
+        },
+        {
+          "id": "f5",
+          "name": "RPS_Cloud_Computing_2026.pdf",
+          "folder": "RPS",
+          "size": 428000,
+          "type": "PDF",
+          "uploadedAt": "2026-12-03T13:10:00Z"
+        },
+        {
+          "id": "f6",
+          "name": "Foto_Struktur_Dosen.jpg",
+          "folder": "Data Dosen",
+          "size": 512000,
+          "type": "JPG",
+          "uploadedAt": "2026-12-05T08:45:00Z"
+        }
+      ]
+    },
+    {
+      "name": "bucket-materi",
+      "description": "Penyimpanan materi perkuliahan",
+      "createdAt": "2026-12-01T08:10:00Z",
+      "folders": [
+        "Cloud_Computing",
+        "Pemrograman_Web",
+        "Basis_Data"
+      ],
+      "files": [
+        {
+          "id": "f7",
+          "name": "Modul_Pertemuan_01_Pengantar_Cloud.pdf",
+          "folder": "Cloud_Computing",
+          "size": 1245000,
+          "type": "PDF",
+          "uploadedAt": "2026-12-02T15:00:00Z"
+        },
+        {
+          "id": "f8",
+          "name": "Latihan_Object_Storage.docx",
+          "folder": "Cloud_Computing",
+          "size": 98400,
+          "type": "DOCX",
+          "uploadedAt": "2026-12-04T16:20:00Z"
+        },
+        {
+          "id": "f9",
+          "name": "Skema_Relasi_Database.jpg",
+          "folder": "Basis_Data",
+          "size": 389120,
+          "type": "JPG",
+          "uploadedAt": "2026-12-06T09:10:00Z"
+        }
+      ]
+    },
+    {
+      "name": "bucket-administrasi",
+      "description": "Dokumen administrasi",
+      "createdAt": "2026-12-01T08:15:00Z",
+      "folders": [
+        "Surat_Keterangan",
+        "Jadwal_Kuliah",
+        "Form_Administrasi"
+      ],
+      "files": [
+        {
+          "id": "f10",
+          "name": "Jadwal_UAS_Gasal_2026.xlsx",
+          "folder": "Jadwal_Kuliah",
+          "size": 142300,
+          "type": "XLSX",
+          "uploadedAt": "2026-12-03T08:00:00Z"
+        },
+        {
+          "id": "f11",
+          "name": "Surat_Aktif_Kuliah_Template.docx",
+          "folder": "Surat_Keterangan",
+          "size": 76500,
+          "type": "DOCX",
+          "uploadedAt": "2026-12-04T11:30:00Z"
+        },
+        {
+          "id": "f12",
+          "name": "Form_Pengajuan_Cuti.pdf",
+          "folder": "Form_Administrasi",
+          "size": 204800,
+          "type": "PDF",
+          "uploadedAt": "2026-12-05T13:40:00Z"
+        }
+      ]
+    },
+    {
+      "name": "bucket-arsip",
+      "description": "Penyimpanan arsip akademik",
+      "createdAt": "2026-12-01T08:20:00Z",
+      "folders": [
+        "Arsip_2025",
+        "Arsip_2026",
+        "Dokumen_Akreditasi"
+      ],
+      "files": [
+        {
+          "id": "f13",
+          "name": "Laporan_Akreditasi_Prodi_SI.pdf",
+          "folder": "Dokumen_Akreditasi",
+          "size": 2150400,
+          "type": "PDF",
+          "uploadedAt": "2026-12-02T10:00:00Z"
+        },
+        {
+          "id": "f14",
+          "name": "Rekap_Kelulusan_2025.xlsx",
+          "folder": "Arsip_2025",
+          "size": 327680,
+          "type": "XLSX",
+          "uploadedAt": "2026-12-05T14:50:00Z"
+        },
+        {
+          "id": "f15",
+          "name": "Dokumentasi_Wisuda_2026.jpg",
+          "folder": "Arsip_2026",
+          "size": 845000,
+          "type": "JPG",
+          "uploadedAt": "2026-12-06T16:15:00Z"
+        }
+      ]
+    }
+  ]
+}
